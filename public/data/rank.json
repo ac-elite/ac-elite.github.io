@@ -14705,6 +14705,63 @@
   "infr": 0
  },
  {
+  "guid": "76561198378667747",
+  "name": "edigioc",
+  "points": 187.26000000000002,
+  "kilometers": 879.9,
+  "collisions": 25,
+  "leaderboard": {
+   "ks_nurburgring_layout_gp_b": {
+    "tatuusfa1": {
+     "laptime": 119495,
+     "laps": 5,
+     "ts": 1775385693775
+    }
+   },
+   "ks_zandvoort_": {
+    "tatuusfa1": {
+     "laptime": 98718,
+     "laps": 49,
+     "ts": 1787555174837
+    }
+   },
+   "ks_barcelona_layout_gp": {
+    "tatuusfa1": {
+     "laptime": 108945,
+     "laps": 6,
+     "ts": 1787679049963
+    }
+   },
+   "imola_": {
+    "tatuusfa1": {
+     "laptime": 107003,
+     "laps": 22,
+     "ts": 1792790954075
+    }
+   },
+   "mugello_": {
+    "tatuusfa1": {
+     "laptime": 109395,
+     "laps": 13,
+     "ts": 1794604768778
+    }
+   },
+   "ks_brands_hatch_gp": {
+    "tatuusfa1": {
+     "laptime": 83670,
+     "laps": 45,
+     "ts": 1796588287844
+    }
+   }
+  },
+  "last_seen": 1796588302676,
+  "wins": 0,
+  "podiums": 3,
+  "poles": 0,
+  "flaps": 0,
+  "infr": 1
+ },
+ {
   "guid": "76561198252023490",
   "name": "TooMeK",
   "points": 187.211,
@@ -14966,63 +15023,6 @@
   "poles": 0,
   "flaps": 0,
   "infr": 5
- },
- {
-  "guid": "76561198378667747",
-  "name": "edigioc",
-  "points": 184.74,
-  "kilometers": 852.6,
-  "collisions": 25,
-  "leaderboard": {
-   "ks_nurburgring_layout_gp_b": {
-    "tatuusfa1": {
-     "laptime": 119495,
-     "laps": 5,
-     "ts": 1775385693775
-    }
-   },
-   "ks_zandvoort_": {
-    "tatuusfa1": {
-     "laptime": 98718,
-     "laps": 49,
-     "ts": 1787555174837
-    }
-   },
-   "ks_barcelona_layout_gp": {
-    "tatuusfa1": {
-     "laptime": 108945,
-     "laps": 6,
-     "ts": 1787679049963
-    }
-   },
-   "imola_": {
-    "tatuusfa1": {
-     "laptime": 107003,
-     "laps": 22,
-     "ts": 1792790954075
-    }
-   },
-   "mugello_": {
-    "tatuusfa1": {
-     "laptime": 109395,
-     "laps": 13,
-     "ts": 1794604768778
-    }
-   },
-   "ks_brands_hatch_gp": {
-    "tatuusfa1": {
-     "laptime": 83670,
-     "laps": 39,
-     "ts": 1796587620761
-    }
-   }
-  },
-  "last_seen": 1796587652135,
-  "wins": 0,
-  "podiums": 3,
-  "poles": 0,
-  "flaps": 0,
-  "infr": 1
  },
  {
   "guid": "76561198076979068",
@@ -197882,7 +197882,7 @@
   "collisions": 0,
   "leaderboard": {
   },
-  "last_seen": 1791083633456,
+  "last_seen": 1796594168694,
   "wins": 0,
   "podiums": 0,
   "poles": 0,
