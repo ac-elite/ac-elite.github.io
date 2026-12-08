@@ -557,9 +557,9 @@
  {
   "guid": "76561198010877229",
   "name": "JoP",
-  "points": 4644.372,
-  "kilometers": 30588.3,
-  "collisions": 1362,
+  "points": 4673.425,
+  "kilometers": 30735.6,
+  "collisions": 1367,
   "leaderboard": {
    "ks_zandvoort_": {
     "tatuusfa1": {
@@ -592,8 +592,8 @@
    "ks_brands_hatch_gp": {
     "tatuusfa1": {
      "laptime": 81085,
-     "laps": 220,
-     "ts": 1790882510280
+     "laps": 251,
+     "ts": 1796672846952
     }
    },
    "ks_nurburgring_layout_gp_b": {
@@ -700,11 +700,11 @@
     }
    }
   },
-  "last_seen": 1796416619204,
-  "wins": 73,
-  "podiums": 325,
+  "last_seen": 1796672935407,
+  "wins": 77,
+  "podiums": 329,
   "poles": 13,
-  "flaps": 49,
+  "flaps": 53,
   "infr": 3
  },
  {
@@ -12963,6 +12963,63 @@
   "infr": 1
  },
  {
+  "guid": "76561198378667747",
+  "name": "edigioc",
+  "points": 216.34,
+  "kilometers": 1173.2,
+  "collisions": 30,
+  "leaderboard": {
+   "ks_nurburgring_layout_gp_b": {
+    "tatuusfa1": {
+     "laptime": 119495,
+     "laps": 5,
+     "ts": 1775385693775
+    }
+   },
+   "ks_zandvoort_": {
+    "tatuusfa1": {
+     "laptime": 98718,
+     "laps": 49,
+     "ts": 1787555174837
+    }
+   },
+   "ks_barcelona_layout_gp": {
+    "tatuusfa1": {
+     "laptime": 108945,
+     "laps": 6,
+     "ts": 1787679049963
+    }
+   },
+   "imola_": {
+    "tatuusfa1": {
+     "laptime": 107003,
+     "laps": 22,
+     "ts": 1792790954075
+    }
+   },
+   "mugello_": {
+    "tatuusfa1": {
+     "laptime": 109395,
+     "laps": 13,
+     "ts": 1794604768778
+    }
+   },
+   "ks_brands_hatch_gp": {
+    "tatuusfa1": {
+     "laptime": 82907,
+     "laps": 109,
+     "ts": 1796689525424
+    }
+   }
+  },
+  "last_seen": 1796689698278,
+  "wins": 0,
+  "podiums": 5,
+  "poles": 0,
+  "flaps": 0,
+  "infr": 1
+ },
+ {
   "guid": "76561198075772560",
   "name": "Spr4YD0wN",
   "points": 215.71499999999997,
@@ -14703,63 +14760,6 @@
   "poles": 2,
   "flaps": 1,
   "infr": 0
- },
- {
-  "guid": "76561198378667747",
-  "name": "edigioc",
-  "points": 187.26000000000002,
-  "kilometers": 879.9,
-  "collisions": 25,
-  "leaderboard": {
-   "ks_nurburgring_layout_gp_b": {
-    "tatuusfa1": {
-     "laptime": 119495,
-     "laps": 5,
-     "ts": 1775385693775
-    }
-   },
-   "ks_zandvoort_": {
-    "tatuusfa1": {
-     "laptime": 98718,
-     "laps": 49,
-     "ts": 1787555174837
-    }
-   },
-   "ks_barcelona_layout_gp": {
-    "tatuusfa1": {
-     "laptime": 108945,
-     "laps": 6,
-     "ts": 1787679049963
-    }
-   },
-   "imola_": {
-    "tatuusfa1": {
-     "laptime": 107003,
-     "laps": 22,
-     "ts": 1792790954075
-    }
-   },
-   "mugello_": {
-    "tatuusfa1": {
-     "laptime": 109395,
-     "laps": 13,
-     "ts": 1794604768778
-    }
-   },
-   "ks_brands_hatch_gp": {
-    "tatuusfa1": {
-     "laptime": 83670,
-     "laps": 45,
-     "ts": 1796588287844
-    }
-   }
-  },
-  "last_seen": 1796588302676,
-  "wins": 0,
-  "podiums": 3,
-  "poles": 0,
-  "flaps": 0,
-  "infr": 1
  },
  {
   "guid": "76561198252023490",
@@ -74214,28 +74214,6 @@
   "infr": 0
  },
  {
-  "guid": "76561199578573488",
-  "name": "MrDankDaddy",
-  "points": 62.249,
-  "kilometers": 98.2,
-  "collisions": 12,
-  "leaderboard": {
-   "mugello_": {
-    "tatuusfa1": {
-     "laptime": 111104,
-     "laps": 10,
-     "ts": 1794613367832
-    }
-   }
-  },
-  "last_seen": 1794613672573,
-  "wins": 0,
-  "podiums": 0,
-  "poles": 0,
-  "flaps": 0,
-  "infr": 0
- },
- {
   "guid": "76561199797313060",
   "name": "Paul",
   "points": 62.242,
@@ -81404,6 +81382,28 @@
    }
   },
   "last_seen": 1767128556118,
+  "wins": 0,
+  "podiums": 0,
+  "poles": 0,
+  "flaps": 0,
+  "infr": 0
+ },
+ {
+  "guid": "76561199578573488",
+  "name": "MrDankDaddy",
+  "points": 60.704,
+  "kilometers": 90.3,
+  "collisions": 15,
+  "leaderboard": {
+   "mugello_": {
+    "tatuusfa1": {
+     "laptime": 111104,
+     "laps": 10,
+     "ts": 1794613367832
+    }
+   }
+  },
+  "last_seen": 1796669098893,
   "wins": 0,
   "podiums": 0,
   "poles": 0,
@@ -170940,6 +170940,28 @@
   "infr": 0
  },
  {
+  "guid": "76561199122626791",
+  "name": "HULLB-TAYLOR",
+  "points": 50.443000000000005,
+  "kilometers": 0.1,
+  "collisions": 8,
+  "leaderboard": {
+   "ks_brands_hatch_gp": {
+    "tatuusfa1": {
+     "laptime": 110418,
+     "laps": 1,
+     "ts": 1796684768328
+    }
+   }
+  },
+  "last_seen": 1796684869495,
+  "wins": 0,
+  "podiums": 0,
+  "poles": 0,
+  "flaps": 0,
+  "infr": 0
+ },
+ {
   "guid": "76561198215413275",
   "name": "Dann",
   "points": 50.443,
@@ -179107,6 +179129,21 @@
   "leaderboard": {
   },
   "last_seen": 1795628490879,
+  "wins": 0,
+  "podiums": 0,
+  "poles": 0,
+  "flaps": 0,
+  "infr": 0
+ },
+ {
+  "guid": "76561198376234627",
+  "name": "Horizon",
+  "points": 50,
+  "kilometers": 4.3,
+  "collisions": 0,
+  "leaderboard": {
+  },
+  "last_seen": 1796684902133,
   "wins": 0,
   "podiums": 0,
   "poles": 0,
@@ -199242,6 +199279,21 @@
   "leaderboard": {
   },
   "last_seen": 1777842822698,
+  "wins": 0,
+  "podiums": 0,
+  "poles": 0,
+  "flaps": 0,
+  "infr": 0
+ },
+ {
+  "guid": "76561198929267082",
+  "name": "Mike406",
+  "points": 49.655,
+  "kilometers": 2.7,
+  "collisions": 1,
+  "leaderboard": {
+  },
+  "last_seen": 1796671240411,
   "wins": 0,
   "podiums": 0,
   "poles": 0,
@@ -232873,6 +232925,28 @@
   "last_seen": 1779228545684,
   "wins": 0,
   "podiums": 1,
+  "poles": 0,
+  "flaps": 0,
+  "infr": 0
+ },
+ {
+  "guid": "76561198929354433",
+  "name": "J.K_main",
+  "points": 47.982,
+  "kilometers": 6.5,
+  "collisions": 3,
+  "leaderboard": {
+   "ks_brands_hatch_gp": {
+    "tatuusfa1": {
+     "laptime": 92589,
+     "laps": 1,
+     "ts": 1796671054109
+    }
+   }
+  },
+  "last_seen": 1796671137936,
+  "wins": 0,
+  "podiums": 0,
   "poles": 0,
   "flaps": 0,
   "infr": 0
@@ -285499,6 +285573,21 @@
   "poles": 0,
   "flaps": 0,
   "infr": 0
+ },
+ {
+  "guid": "76561198157343460",
+  "name": "Trent",
+  "points": 41.589999999999996,
+  "kilometers": 0.1,
+  "collisions": 9,
+  "leaderboard": {
+  },
+  "last_seen": 1796684861558,
+  "wins": 0,
+  "podiums": 0,
+  "poles": 0,
+  "flaps": 0,
+  "infr": 1
  },
  {
   "guid": "76561198983880385",
