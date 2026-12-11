@@ -10316,7 +10316,7 @@
  },
  {
   "guid": "76561197960267366",
-  "name": "Hxnry",
+  "name": "despartan",
   "points": 259.984,
   "kilometers": 2965.2,
   "collisions": 272,
@@ -10378,7 +10378,7 @@
     }
    }
   },
-  "last_seen": 1794612514609,
+  "last_seen": 1796985343799,
   "wins": 5,
   "podiums": 14,
   "poles": 3,
@@ -11233,6 +11233,63 @@
   "infr": 0
  },
  {
+  "guid": "76561198378667747",
+  "name": "edigioc",
+  "points": 245.009,
+  "kilometers": 1552,
+  "collisions": 49,
+  "leaderboard": {
+   "ks_nurburgring_layout_gp_b": {
+    "tatuusfa1": {
+     "laptime": 119495,
+     "laps": 5,
+     "ts": 1775385693775
+    }
+   },
+   "ks_zandvoort_": {
+    "tatuusfa1": {
+     "laptime": 98718,
+     "laps": 49,
+     "ts": 1787555174837
+    }
+   },
+   "ks_barcelona_layout_gp": {
+    "tatuusfa1": {
+     "laptime": 108945,
+     "laps": 6,
+     "ts": 1787679049963
+    }
+   },
+   "imola_": {
+    "tatuusfa1": {
+     "laptime": 107003,
+     "laps": 22,
+     "ts": 1792790954075
+    }
+   },
+   "mugello_": {
+    "tatuusfa1": {
+     "laptime": 109395,
+     "laps": 13,
+     "ts": 1794604768778
+    }
+   },
+   "ks_brands_hatch_gp": {
+    "tatuusfa1": {
+     "laptime": 82579,
+     "laps": 191,
+     "ts": 1796987184262
+    }
+   }
+  },
+  "last_seen": 1796987265169,
+  "wins": 0,
+  "podiums": 5,
+  "poles": 0,
+  "flaps": 0,
+  "infr": 1
+ },
+ {
   "guid": "76561198161331106",
   "name": "G",
   "points": 244.332,
@@ -11633,63 +11690,6 @@
   "poles": 89,
   "flaps": 76,
   "infr": 172
- },
- {
-  "guid": "76561198378667747",
-  "name": "edigioc",
-  "points": 237.996,
-  "kilometers": 1437,
-  "collisions": 45,
-  "leaderboard": {
-   "ks_nurburgring_layout_gp_b": {
-    "tatuusfa1": {
-     "laptime": 119495,
-     "laps": 5,
-     "ts": 1775385693775
-    }
-   },
-   "ks_zandvoort_": {
-    "tatuusfa1": {
-     "laptime": 98718,
-     "laps": 49,
-     "ts": 1787555174837
-    }
-   },
-   "ks_barcelona_layout_gp": {
-    "tatuusfa1": {
-     "laptime": 108945,
-     "laps": 6,
-     "ts": 1787679049963
-    }
-   },
-   "imola_": {
-    "tatuusfa1": {
-     "laptime": 107003,
-     "laps": 22,
-     "ts": 1792790954075
-    }
-   },
-   "mugello_": {
-    "tatuusfa1": {
-     "laptime": 109395,
-     "laps": 13,
-     "ts": 1794604768778
-    }
-   },
-   "ks_brands_hatch_gp": {
-    "tatuusfa1": {
-     "laptime": 82579,
-     "laps": 172,
-     "ts": 1796926269333
-    }
-   }
-  },
-  "last_seen": 1796926301166,
-  "wins": 0,
-  "podiums": 5,
-  "poles": 0,
-  "flaps": 0,
-  "infr": 1
  },
  {
   "guid": "76561198258292014",
@@ -109882,6 +109882,28 @@
    }
   },
   "last_seen": 1765924276777,
+  "wins": 0,
+  "podiums": 0,
+  "poles": 0,
+  "flaps": 0,
+  "infr": 0
+ },
+ {
+  "guid": "76561198372122268",
+  "name": "Cam Mora",
+  "points": 56.219,
+  "kilometers": 25.1,
+  "collisions": 9,
+  "leaderboard": {
+   "ks_brands_hatch_gp": {
+    "tatuusfa1": {
+     "laptime": 84929,
+     "laps": 4,
+     "ts": 1796946020591
+    }
+   }
+  },
+  "last_seen": 1796946136861,
   "wins": 0,
   "podiums": 0,
   "poles": 0,
@@ -267182,28 +267204,6 @@
   "infr": 1
  },
  {
-  "guid": "76561199566844686",
-  "name": "Stjopka",
-  "points": 44.261,
-  "kilometers": 68.3,
-  "collisions": 8,
-  "leaderboard": {
-   "ks_red_bull_ring_layout_gp": {
-    "tatuusfa1": {
-     "laptime": 93124,
-     "laps": 6,
-     "ts": 1795815690307
-    }
-   }
-  },
-  "last_seen": 1795815820978,
-  "wins": 0,
-  "podiums": 0,
-  "poles": 0,
-  "flaps": 0,
-  "infr": 2
- },
- {
   "guid": "76561199831689603",
   "name": "yassin.s",
   "points": 44.26,
@@ -267387,6 +267387,28 @@
   "poles": 0,
   "flaps": 0,
   "infr": 1
+ },
+ {
+  "guid": "76561199566844686",
+  "name": "Stjopka",
+  "points": 44.239000000000004,
+  "kilometers": 69.2,
+  "collisions": 8,
+  "leaderboard": {
+   "ks_red_bull_ring_layout_gp": {
+    "tatuusfa1": {
+     "laptime": 93124,
+     "laps": 6,
+     "ts": 1795815690307
+    }
+   }
+  },
+  "last_seen": 1796942205340,
+  "wins": 0,
+  "podiums": 0,
+  "poles": 0,
+  "flaps": 0,
+  "infr": 2
  },
  {
   "guid": "76561199029344026",
@@ -292998,6 +293020,21 @@
   "leaderboard": {
   },
   "last_seen": 1782331123882,
+  "wins": 0,
+  "podiums": 0,
+  "poles": 0,
+  "flaps": 0,
+  "infr": 1
+ },
+ {
+  "guid": "76561199089016867",
+  "name": "juankbeta14",
+  "points": 40.199,
+  "kilometers": 32.8,
+  "collisions": 15,
+  "leaderboard": {
+  },
+  "last_seen": 1796946136748,
   "wins": 0,
   "podiums": 0,
   "poles": 0,
