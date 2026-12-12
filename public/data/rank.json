@@ -10771,6 +10771,63 @@
   "infr": 4
  },
  {
+  "guid": "76561198378667747",
+  "name": "edigioc",
+  "points": 251.079,
+  "kilometers": 1617.2,
+  "collisions": 49,
+  "leaderboard": {
+   "ks_nurburgring_layout_gp_b": {
+    "tatuusfa1": {
+     "laptime": 119495,
+     "laps": 5,
+     "ts": 1775385693775
+    }
+   },
+   "ks_zandvoort_": {
+    "tatuusfa1": {
+     "laptime": 98718,
+     "laps": 49,
+     "ts": 1787555174837
+    }
+   },
+   "ks_barcelona_layout_gp": {
+    "tatuusfa1": {
+     "laptime": 108945,
+     "laps": 6,
+     "ts": 1787679049963
+    }
+   },
+   "imola_": {
+    "tatuusfa1": {
+     "laptime": 107003,
+     "laps": 22,
+     "ts": 1792790954075
+    }
+   },
+   "mugello_": {
+    "tatuusfa1": {
+     "laptime": 109395,
+     "laps": 13,
+     "ts": 1794604768778
+    }
+   },
+   "ks_brands_hatch_gp": {
+    "tatuusfa1": {
+     "laptime": 82579,
+     "laps": 206,
+     "ts": 1797029699593
+    }
+   }
+  },
+  "last_seen": 1797029987413,
+  "wins": 0,
+  "podiums": 5,
+  "poles": 0,
+  "flaps": 0,
+  "infr": 1
+ },
+ {
   "guid": "76561198326733995",
   "name": "sarinkodappully",
   "points": 250.80599999999998,
@@ -11231,63 +11288,6 @@
   "poles": 3,
   "flaps": 0,
   "infr": 0
- },
- {
-  "guid": "76561198378667747",
-  "name": "edigioc",
-  "points": 245.009,
-  "kilometers": 1552,
-  "collisions": 49,
-  "leaderboard": {
-   "ks_nurburgring_layout_gp_b": {
-    "tatuusfa1": {
-     "laptime": 119495,
-     "laps": 5,
-     "ts": 1775385693775
-    }
-   },
-   "ks_zandvoort_": {
-    "tatuusfa1": {
-     "laptime": 98718,
-     "laps": 49,
-     "ts": 1787555174837
-    }
-   },
-   "ks_barcelona_layout_gp": {
-    "tatuusfa1": {
-     "laptime": 108945,
-     "laps": 6,
-     "ts": 1787679049963
-    }
-   },
-   "imola_": {
-    "tatuusfa1": {
-     "laptime": 107003,
-     "laps": 22,
-     "ts": 1792790954075
-    }
-   },
-   "mugello_": {
-    "tatuusfa1": {
-     "laptime": 109395,
-     "laps": 13,
-     "ts": 1794604768778
-    }
-   },
-   "ks_brands_hatch_gp": {
-    "tatuusfa1": {
-     "laptime": 82579,
-     "laps": 191,
-     "ts": 1796987184262
-    }
-   }
-  },
-  "last_seen": 1796987265169,
-  "wins": 0,
-  "podiums": 5,
-  "poles": 0,
-  "flaps": 0,
-  "infr": 1
  },
  {
   "guid": "76561198161331106",
@@ -180528,6 +180528,21 @@
   "leaderboard": {
   },
   "last_seen": 1788289798311,
+  "wins": 0,
+  "podiums": 0,
+  "poles": 0,
+  "flaps": 0,
+  "infr": 0
+ },
+ {
+  "guid": "76561198744121072",
+  "name": "mojucalfonso",
+  "points": 49.983,
+  "kilometers": 11.1,
+  "collisions": 0,
+  "leaderboard": {
+  },
+  "last_seen": 1796989267059,
   "wins": 0,
   "podiums": 0,
   "poles": 0,
