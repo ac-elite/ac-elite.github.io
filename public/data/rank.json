@@ -9101,6 +9101,63 @@
   "infr": 1
  },
  {
+  "guid": "76561198378667747",
+  "name": "edigioc",
+  "points": 337.537,
+  "kilometers": 2425.7,
+  "collisions": 68,
+  "leaderboard": {
+   "ks_nurburgring_layout_gp_b": {
+    "tatuusfa1": {
+     "laptime": 119495,
+     "laps": 5,
+     "ts": 1775385693775
+    }
+   },
+   "ks_zandvoort_": {
+    "tatuusfa1": {
+     "laptime": 98718,
+     "laps": 49,
+     "ts": 1787555174837
+    }
+   },
+   "ks_barcelona_layout_gp": {
+    "tatuusfa1": {
+     "laptime": 108945,
+     "laps": 6,
+     "ts": 1787679049963
+    }
+   },
+   "imola_": {
+    "tatuusfa1": {
+     "laptime": 107003,
+     "laps": 22,
+     "ts": 1792790954075
+    }
+   },
+   "mugello_": {
+    "tatuusfa1": {
+     "laptime": 109395,
+     "laps": 13,
+     "ts": 1794604768778
+    }
+   },
+   "ks_brands_hatch_gp": {
+    "tatuusfa1": {
+     "laptime": 81988,
+     "laps": 375,
+     "ts": 1797241861685
+    }
+   }
+  },
+  "last_seen": 1797241984367,
+  "wins": 6,
+  "podiums": 14,
+  "poles": 0,
+  "flaps": 5,
+  "infr": 1
+ },
+ {
   "guid": "76561199479560632",
   "name": "okajima",
   "points": 337.043,
@@ -9509,63 +9566,6 @@
   "poles": 2,
   "flaps": 1,
   "infr": 16
- },
- {
-  "guid": "76561198378667747",
-  "name": "edigioc",
-  "points": 322.161,
-  "kilometers": 2258.2,
-  "collisions": 66,
-  "leaderboard": {
-   "ks_nurburgring_layout_gp_b": {
-    "tatuusfa1": {
-     "laptime": 119495,
-     "laps": 5,
-     "ts": 1775385693775
-    }
-   },
-   "ks_zandvoort_": {
-    "tatuusfa1": {
-     "laptime": 98718,
-     "laps": 49,
-     "ts": 1787555174837
-    }
-   },
-   "ks_barcelona_layout_gp": {
-    "tatuusfa1": {
-     "laptime": 108945,
-     "laps": 6,
-     "ts": 1787679049963
-    }
-   },
-   "imola_": {
-    "tatuusfa1": {
-     "laptime": 107003,
-     "laps": 22,
-     "ts": 1792790954075
-    }
-   },
-   "mugello_": {
-    "tatuusfa1": {
-     "laptime": 109395,
-     "laps": 13,
-     "ts": 1794604768778
-    }
-   },
-   "ks_brands_hatch_gp": {
-    "tatuusfa1": {
-     "laptime": 82443,
-     "laps": 343,
-     "ts": 1797204424305
-    }
-   }
-  },
-  "last_seen": 1797204491176,
-  "wins": 6,
-  "podiums": 14,
-  "poles": 0,
-  "flaps": 5,
-  "infr": 1
  },
  {
   "guid": "76561198399478476",
@@ -58734,6 +58734,28 @@
   "infr": 0
  },
  {
+  "guid": "76561198347270935",
+  "name": "PYM",
+  "points": 66.96799999999999,
+  "kilometers": 47.8,
+  "collisions": 1,
+  "leaderboard": {
+   "ks_brands_hatch_gp": {
+    "tatuusfa1": {
+     "laptime": 84568,
+     "laps": 8,
+     "ts": 1797205195070
+    }
+   }
+  },
+  "last_seen": 1797205389957,
+  "wins": 1,
+  "podiums": 1,
+  "poles": 0,
+  "flaps": 0,
+  "infr": 0
+ },
+ {
   "guid": "76561198115762320",
   "name": "Monkey D. Mandorle",
   "points": 66.962,
@@ -85700,28 +85722,6 @@
    }
   },
   "last_seen": 1764710813977,
-  "wins": 0,
-  "podiums": 0,
-  "poles": 0,
-  "flaps": 0,
-  "infr": 0
- },
- {
-  "guid": "76561198347270935",
-  "name": "PYM",
-  "points": 59.938,
-  "kilometers": 16.5,
-  "collisions": 0,
-  "leaderboard": {
-   "ks_brands_hatch_gp": {
-    "tatuusfa1": {
-     "laptime": 86173,
-     "laps": 3,
-     "ts": 1797204163970
-    }
-   }
-  },
-  "last_seen": 1797204491176,
   "wins": 0,
   "podiums": 0,
   "poles": 0,
