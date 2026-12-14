@@ -557,9 +557,9 @@
  {
   "guid": "76561198010877229",
   "name": "JoP",
-  "points": 4673.425,
-  "kilometers": 30735.6,
-  "collisions": 1367,
+  "points": 4689.2519999999995,
+  "kilometers": 30847.7,
+  "collisions": 1373,
   "leaderboard": {
    "ks_zandvoort_": {
     "tatuusfa1": {
@@ -592,8 +592,8 @@
    "ks_brands_hatch_gp": {
     "tatuusfa1": {
      "laptime": 81085,
-     "laps": 251,
-     "ts": 1796672846952
+     "laps": 275,
+     "ts": 1797197552234
     }
    },
    "ks_nurburgring_layout_gp_b": {
@@ -700,11 +700,11 @@
     }
    }
   },
-  "last_seen": 1796672935407,
-  "wins": 77,
-  "podiums": 329,
+  "last_seen": 1797203689367,
+  "wins": 79,
+  "podiums": 332,
   "poles": 13,
-  "flaps": 53,
+  "flaps": 56,
   "infr": 3
  },
  {
@@ -9101,6 +9101,63 @@
   "infr": 1
  },
  {
+  "guid": "76561198378667747",
+  "name": "edigioc",
+  "points": 337.537,
+  "kilometers": 2425.7,
+  "collisions": 68,
+  "leaderboard": {
+   "ks_nurburgring_layout_gp_b": {
+    "tatuusfa1": {
+     "laptime": 119495,
+     "laps": 5,
+     "ts": 1775385693775
+    }
+   },
+   "ks_zandvoort_": {
+    "tatuusfa1": {
+     "laptime": 98718,
+     "laps": 49,
+     "ts": 1787555174837
+    }
+   },
+   "ks_barcelona_layout_gp": {
+    "tatuusfa1": {
+     "laptime": 108945,
+     "laps": 6,
+     "ts": 1787679049963
+    }
+   },
+   "imola_": {
+    "tatuusfa1": {
+     "laptime": 107003,
+     "laps": 22,
+     "ts": 1792790954075
+    }
+   },
+   "mugello_": {
+    "tatuusfa1": {
+     "laptime": 109395,
+     "laps": 13,
+     "ts": 1794604768778
+    }
+   },
+   "ks_brands_hatch_gp": {
+    "tatuusfa1": {
+     "laptime": 81988,
+     "laps": 375,
+     "ts": 1797241861685
+    }
+   }
+  },
+  "last_seen": 1797241984367,
+  "wins": 6,
+  "podiums": 14,
+  "poles": 0,
+  "flaps": 5,
+  "infr": 1
+ },
+ {
   "guid": "76561199479560632",
   "name": "okajima",
   "points": 337.043,
@@ -9623,63 +9680,6 @@
   "poles": 3,
   "flaps": 0,
   "infr": 4
- },
- {
-  "guid": "76561198378667747",
-  "name": "edigioc",
-  "points": 295.477,
-  "kilometers": 2010.7,
-  "collisions": 60,
-  "leaderboard": {
-   "ks_nurburgring_layout_gp_b": {
-    "tatuusfa1": {
-     "laptime": 119495,
-     "laps": 5,
-     "ts": 1775385693775
-    }
-   },
-   "ks_zandvoort_": {
-    "tatuusfa1": {
-     "laptime": 98718,
-     "laps": 49,
-     "ts": 1787555174837
-    }
-   },
-   "ks_barcelona_layout_gp": {
-    "tatuusfa1": {
-     "laptime": 108945,
-     "laps": 6,
-     "ts": 1787679049963
-    }
-   },
-   "imola_": {
-    "tatuusfa1": {
-     "laptime": 107003,
-     "laps": 22,
-     "ts": 1792790954075
-    }
-   },
-   "mugello_": {
-    "tatuusfa1": {
-     "laptime": 109395,
-     "laps": 13,
-     "ts": 1794604768778
-    }
-   },
-   "ks_brands_hatch_gp": {
-    "tatuusfa1": {
-     "laptime": 82502,
-     "laps": 288,
-     "ts": 1797121089839
-    }
-   }
-  },
-  "last_seen": 1797121491631,
-  "wins": 3,
-  "podiums": 9,
-  "poles": 0,
-  "flaps": 4,
-  "infr": 1
  },
  {
   "guid": "76561198029742156",
@@ -33477,6 +33477,49 @@
   "podiums": 1,
   "poles": 0,
   "flaps": 0,
+  "infr": 1
+ },
+ {
+  "guid": "76561199797360159",
+  "name": "Deadvid_Xze",
+  "points": 86.156,
+  "kilometers": 440.4,
+  "collisions": 41,
+  "leaderboard": {
+   "ks_silverstone_gp": {
+    "tatuusfa1": {
+     "laptime": 128797,
+     "laps": 2,
+     "ts": 1765924919901
+    }
+   },
+   "imola_": {
+    "tatuusfa1": {
+     "laptime": 107475,
+     "laps": 6,
+     "ts": 1779566326036
+    }
+   },
+   "spa_": {
+    "tatuusfa1": {
+     "laptime": 140453,
+     "laps": 23,
+     "ts": 1780779997342
+    }
+   },
+   "ks_brands_hatch_gp": {
+    "tatuusfa1": {
+     "laptime": 82940,
+     "laps": 11,
+     "ts": 1797200485319
+    }
+   }
+  },
+  "last_seen": 1797200510162,
+  "wins": 1,
+  "podiums": 1,
+  "poles": 0,
+  "flaps": 1,
   "infr": 1
  },
  {
@@ -58691,6 +58734,28 @@
   "infr": 0
  },
  {
+  "guid": "76561198347270935",
+  "name": "PYM",
+  "points": 66.96799999999999,
+  "kilometers": 47.8,
+  "collisions": 1,
+  "leaderboard": {
+   "ks_brands_hatch_gp": {
+    "tatuusfa1": {
+     "laptime": 84568,
+     "laps": 8,
+     "ts": 1797205195070
+    }
+   }
+  },
+  "last_seen": 1797205389957,
+  "wins": 1,
+  "podiums": 1,
+  "poles": 0,
+  "flaps": 0,
+  "infr": 0
+ },
+ {
   "guid": "76561198115762320",
   "name": "Monkey D. Mandorle",
   "points": 66.962,
@@ -72280,6 +72345,28 @@
   "infr": 0
  },
  {
+  "guid": "76561198757629473",
+  "name": "KettleChips",
+  "points": 62.804,
+  "kilometers": 55.5,
+  "collisions": 2,
+  "leaderboard": {
+   "ks_brands_hatch_gp": {
+    "tatuusfa1": {
+     "laptime": 85201,
+     "laps": 9,
+     "ts": 1797200207495
+    }
+   }
+  },
+  "last_seen": 1797200276777,
+  "wins": 0,
+  "podiums": 1,
+  "poles": 0,
+  "flaps": 0,
+  "infr": 0
+ },
+ {
   "guid": "76561198078927894",
   "name": "EfroShaq",
   "points": 62.802,
@@ -74174,42 +74261,6 @@
   "poles": 0,
   "flaps": 0,
   "infr": 0
- },
- {
-  "guid": "76561199797360159",
-  "name": "Deadvid_Xze",
-  "points": 62.271,
-  "kilometers": 329.1,
-  "collisions": 30,
-  "leaderboard": {
-   "ks_silverstone_gp": {
-    "tatuusfa1": {
-     "laptime": 128797,
-     "laps": 2,
-     "ts": 1765924919901
-    }
-   },
-   "imola_": {
-    "tatuusfa1": {
-     "laptime": 107475,
-     "laps": 6,
-     "ts": 1779566326036
-    }
-   },
-   "spa_": {
-    "tatuusfa1": {
-     "laptime": 140453,
-     "laps": 23,
-     "ts": 1780779997342
-    }
-   }
-  },
-  "last_seen": 1780780228863,
-  "wins": 0,
-  "podiums": 0,
-  "poles": 0,
-  "flaps": 0,
-  "infr": 1
  },
  {
   "guid": "76561198244570576",
@@ -105458,7 +105509,7 @@
   "guid": "76561198066582408",
   "name": "Fleco",
   "points": 56.764,
-  "kilometers": 131.1,
+  "kilometers": 144.2,
   "collisions": 23,
   "leaderboard": {
    "spa_": {
@@ -105483,7 +105534,7 @@
     }
    }
   },
-  "last_seen": 1797141691340,
+  "last_seen": 1797142057534,
   "wins": 0,
   "podiums": 0,
   "poles": 0,
@@ -198065,21 +198116,6 @@
   "infr": 0
  },
  {
-  "guid": "76561198757629473",
-  "name": "KettleChips",
-  "points": 49.684,
-  "kilometers": 8.7,
-  "collisions": 0,
-  "leaderboard": {
-  },
-  "last_seen": 1796594168694,
-  "wins": 0,
-  "podiums": 0,
-  "poles": 0,
-  "flaps": 0,
-  "infr": 0
- },
- {
   "guid": "76561199179243652",
   "name": "XANTARES",
   "points": 49.683,
@@ -208560,6 +208596,21 @@
   "leaderboard": {
   },
   "last_seen": 1783975392655,
+  "wins": 0,
+  "podiums": 0,
+  "poles": 0,
+  "flaps": 0,
+  "infr": 0
+ },
+ {
+  "guid": "76561199877360247",
+  "name": "iago rodrigues_leco",
+  "points": 49.421,
+  "kilometers": 3,
+  "collisions": 1,
+  "leaderboard": {
+  },
+  "last_seen": 1797204414992,
   "wins": 0,
   "podiums": 0,
   "poles": 0,
