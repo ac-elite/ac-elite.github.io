@@ -7863,8 +7863,8 @@
  {
   "guid": "76561198765215876",
   "name": "scooby25(SpyRats)",
-  "points": 504.925,
-  "kilometers": 3007.2,
+  "points": 504.425,
+  "kilometers": 3007.1,
   "collisions": 70,
   "leaderboard": {
    "mugello_": {
@@ -7903,12 +7903,12 @@
     }
    }
   },
-  "last_seen": 1798647217477,
+  "last_seen": 1798647305702,
   "wins": 17,
   "podiums": 35,
   "poles": 6,
   "flaps": 8,
-  "infr": 2
+  "infr": 3
  },
  {
   "guid": "76561199509801043",
@@ -44156,6 +44156,28 @@
   "infr": 0
  },
  {
+  "guid": "76561198681901718",
+  "name": "bandor680",
+  "points": 74.477,
+  "kilometers": 84.2,
+  "collisions": 1,
+  "leaderboard": {
+   "spa_": {
+    "tatuusfa1": {
+     "laptime": 145442,
+     "laps": 8,
+     "ts": 1798647396087
+    }
+   }
+  },
+  "last_seen": 1798647579253,
+  "wins": 1,
+  "podiums": 1,
+  "poles": 0,
+  "flaps": 1,
+  "infr": 0
+ },
+ {
   "guid": "76561199468019310",
   "name": "SAMIR",
   "points": 74.445,
@@ -44597,28 +44619,6 @@
   "poles": 0,
   "flaps": 0,
   "infr": 5
- },
- {
-  "guid": "76561198681901718",
-  "name": "bandor680",
-  "points": 74.191,
-  "kilometers": 66.6,
-  "collisions": 0,
-  "leaderboard": {
-   "spa_": {
-    "tatuusfa1": {
-     "laptime": 145442,
-     "laps": 7,
-     "ts": 1798647126620
-    }
-   }
-  },
-  "last_seen": 1798647217477,
-  "wins": 1,
-  "podiums": 1,
-  "poles": 0,
-  "flaps": 1,
-  "infr": 0
  },
  {
   "guid": "76561199467890731",
@@ -79063,28 +79063,6 @@
   "infr": 0
  },
  {
-  "guid": "76561199811440891",
-  "name": "Bence0703",
-  "points": 61.323,
-  "kilometers": 72.6,
-  "collisions": 6,
-  "leaderboard": {
-   "spa_": {
-    "tatuusfa1": {
-     "laptime": 146186,
-     "laps": 4,
-     "ts": 1798647163877
-    }
-   }
-  },
-  "last_seen": 1798647217477,
-  "wins": 0,
-  "podiums": 1,
-  "poles": 0,
-  "flaps": 0,
-  "infr": 0
- },
- {
   "guid": "76561198169278652",
   "name": "Fasto",
   "points": 61.318999999999996,
@@ -82210,6 +82188,28 @@
    }
   },
   "last_seen": 1766631639668,
+  "wins": 0,
+  "podiums": 1,
+  "poles": 0,
+  "flaps": 0,
+  "infr": 0
+ },
+ {
+  "guid": "76561199811440891",
+  "name": "Bence0703",
+  "points": 60.653,
+  "kilometers": 83.4,
+  "collisions": 9,
+  "leaderboard": {
+   "spa_": {
+    "tatuusfa1": {
+     "laptime": 146186,
+     "laps": 4,
+     "ts": 1798647163877
+    }
+   }
+  },
+  "last_seen": 1798647505679,
   "wins": 0,
   "podiums": 1,
   "poles": 0,
